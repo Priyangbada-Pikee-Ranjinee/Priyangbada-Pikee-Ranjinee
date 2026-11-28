@@ -35,14 +35,9 @@
 </table>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
 <h2>🩸 &gt; whoami</h2>
-<table align="center">
-  <tr><td>👤 <b>Name</b></td><td>Ranjinee</td></tr>
-  <tr><td>🏛️ <b>Base</b></td><td>ULAB — BSc CSE</td></tr>
-  <tr><td>🧠 <b>Technique 1</b></td><td>AI / ML — teaching machines to think</td></tr>
-  <tr><td>🎮 <b>Technique 2</b></td><td>Game Dev — building worlds that feel alive</td></tr>
-  <tr><td>⚔️ <b>Style</b></td><td>Calm like a blade. Ruthless like a curse.</td></tr>
-  <tr><td>🔥 <b>Status</b></td><td>Training models · Leveling up every day</td></tr>
-</table>
+<p align="center">
+  <img src="whoami.svg" width="100%" alt="whoami terminal"/>
+</p>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
 <h2>⚔️ &gt; cursed arsenal</h2>
 <p align="center">
