@@ -9,9 +9,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=24&duration=3500&pause=900&color=C62E3A&center=true&vCenter=true&width=650&lines=%F0%9F%A7%A3+Scarf+on.+Blades+drawn.;AI%2FML+Engineer+in+training;Game+Developer;Silent.+Focused.+Unstoppable.;CSE+%40+ULAB" alt="Typing SVG" />
 </p>
-<!-- Anime GIF: replace PASTE_GIF_LINK_HERE with a GIF link (ends in .gif) -->
+<!-- Anime GIF (aot.gif uploaded to this repo) -->
 <p align="center">
-  <img src="PASTE_GIF_LINK_HERE" width="420" alt="anime gif"/>
+  <img src="aot.gif" width="420" alt="anime gif"/>
 </p>
 <!-- Profile views + follow -->
 <p align="center">
@@ -25,7 +25,7 @@
 🧣 `> whoami`
 ```yaml
 name:      Ranjinee
-base:      ULAB — BSc CSE (BBA Minor)
+base:      ULAB — BSc CSE
 class:     AI/ML Engineer  ×  Game Developer
 weapon:    Python, neural nets & game engines
 mission:   Build intelligent systems and games that feel alive
@@ -81,7 +81,7 @@ code:      Protect what matters. Cut down every bug.
 </p>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C62E3A,100:0D0D0D&height=3" width="100%"/>
 <p align="center">
-  <img src="PASTE_SECOND_GIF_LINK_HERE" width="320" alt="anime gif"/>
+  <img src="sakuna.gif" width="380" alt="anime gif"/>
 </p>
 🐍 `> clearing the field`
 <p align="center">
