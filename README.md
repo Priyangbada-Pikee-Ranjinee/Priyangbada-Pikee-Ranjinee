@@ -34,17 +34,17 @@
   </tr>
 </table>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
-🩸 `> whoami`
-```yaml
-name:          Ranjinee
-base:          ULAB — BSc CSE
-technique_1:   AI / ML        # teaching machines to think
-technique_2:   Game Dev       # building worlds that feel alive
-style:         Calm like a blade. Ruthless like a curse.
-status:        Training models · Leveling up every day
-```
+<h2>🩸 &gt; whoami</h2>
+<table align="center">
+  <tr><td>👤 <b>Name</b></td><td>Ranjinee</td></tr>
+  <tr><td>🏛️ <b>Base</b></td><td>ULAB — BSc CSE</td></tr>
+  <tr><td>🧠 <b>Technique 1</b></td><td>AI / ML — teaching machines to think</td></tr>
+  <tr><td>🎮 <b>Technique 2</b></td><td>Game Dev — building worlds that feel alive</td></tr>
+  <tr><td>⚔️ <b>Style</b></td><td>Calm like a blade. Ruthless like a curse.</td></tr>
+  <tr><td>🔥 <b>Status</b></td><td>Training models · Leveling up every day</td></tr>
+</table>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
-⚔️ `> cursed arsenal`
+<h2>⚔️ &gt; cursed arsenal</h2>
 <p align="center">
   <b>🧠 AI / ML</b><br/><br/>
   <img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=FF4D6D"/>
@@ -71,19 +71,16 @@ status:        Training models · Leveling up every day
   <img src="https://img.shields.io/badge/VS_Code-B3001B?style=for-the-badge&logo=visualstudiocode&logoColor=EDE0D4"/>
 </p>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
-📊 `> battle record`
+<h2>📊 &gt; battle record</h2>
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Priyangbada-Pikee-Ranjinee&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FF4D6D&text_color=EDE0D4&icon_color=B3001B&ring_color=FF4D6D&custom_title=Battle%20Record"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Priyangbada-Pikee-Ranjinee&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FF4D6D&text_color=EDE0D4&icon_color=B3001B&ring_color=FF4D6D&hide_rank=true&custom_title=Battle%20Record"/>
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyangbada-Pikee-Ranjinee&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FF4D6D&text_color=EDE0D4&custom_title=Cursed%20Techniques"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Priyangbada-Pikee-Ranjinee&hide_border=true&background=0A0A0A&ring=FF4D6D&fire=B3001B&currStreakNum=EDE0D4&sideNums=EDE0D4&currStreakLabel=FF4D6D&sideLabels=FF4D6D&dates=8D6E73&stroke=3D0A12"/>
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Priyangbada-Pikee-Ranjinee&bg_color=0A0A0A&color=EDE0D4&line=FF4D6D&point=B3001B&area=true&area_color=6A040F&title_color=FF4D6D&hide_border=true&custom_title=Cursed%20Energy%20Output" width="100%"/>
-</p>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
-🐍 `> the curse devours my commits`
+<h2>🐍 &gt; the curse devours my commits</h2>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Priyangbada-Pikee-Ranjinee/Priyangbada-Pikee-Ranjinee/output/cursed-snake.svg" alt="contribution snake" width="100%"/>
 </p>
