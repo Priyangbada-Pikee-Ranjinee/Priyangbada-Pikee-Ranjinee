@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B3001B" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#6A040F" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4D6D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFE5EC"/>
+      <stop offset="100%" stop-color="#FF4D6D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <style>
+      .pulse  { animation: pulse 3.2s ease-in-out infinite; transform-origin: 500px 120px; }
+      .ring   { fill: none; stroke: #FF4D6D; stroke-width: 1.4; transform-origin: 500px 120px; animation: ring 4.8s ease-out infinite; opacity: 0; }
+      .r2 { animation-delay: 1.6s; } .r3 { animation-delay: 3.2s; }
+      .slash  { stroke: url(#blade); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 520; stroke-dashoffset: 520; animation: slash 4.8s ease-in-out infinite; }
+      .s2 { animation-delay: .35s; }
+      .title  { font: 700 64px Georgia, 'Times New Roman', serif; letter-spacing: 18px; fill: #EDE0D4; animation: flicker 4.8s linear infinite; }
+      .ghost  { font: 700 64px Georgia, 'Times New Roman', serif; letter-spacing: 18px; fill: #FF4D6D; opacity: .55; animation: glitch 4.8s steps(1) infinite; }
+      .sub    { font: 600 15px 'Courier New', monospace; letter-spacing: 6px; fill: #FF4D6D; }
+      .mark   { stroke: #B3001B; stroke-width: 2.5; fill: none; stroke-linecap: round; opacity: .8; animation: breathe 3.2s ease-in-out infinite; }
+      .ember  { fill: #FF4D6D; animation: rise 6s linear infinite; opacity: 0; }
+      .e2{animation-delay:1s}.e3{animation-delay:2s}.e4{animation-delay:3s}.e5{animation-delay:4s}.e6{animation-delay:5s}
+      @keyframes pulse   { 0%,100% { transform: scale(.9); opacity: .7 } 50% { transform: scale(1.08); opacity: 1 } }
+      @keyframes ring    { 0% { transform: scale(.2); opacity: .9 } 100% { transform: scale(3.2); opacity: 0 } }
+      @keyframes slash   { 0%,55% { stroke-dashoffset: 520; opacity: 1 } 68% { stroke-dashoffset: 0; opacity: 1 } 85%,100% { stroke-dashoffset: -520; opacity: 0 } }
+      @keyframes flicker { 0%,60%,64%,100% { opacity: 1 } 62% { opacity: .35 } 66% { opacity: .8 } }
+      @keyframes glitch  { 0%,58%,72%,100% { transform: translate(0,0); opacity: 0 } 60% { transform: translate(-5px,2px); opacity: .6 } 64% { transform: translate(4px,-2px); opacity: .6 } 68% { transform: translate(-2px,0); opacity: .4 } }
+      @keyframes breathe { 0%,100% { opacity: .35 } 50% { opacity: .95 } }
+      @keyframes rise    { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: .9 } 100% { transform: translateY(-200px); opacity: 0 } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="240" fill="#0A0A0A"/>
+  <ellipse class="pulse" cx="500" cy="120" rx="360" ry="140" fill="url(#glow)"/>
+
+  <circle class="ring"    cx="500" cy="120" r="60"/>
+  <circle class="ring r2" cx="500" cy="120" r="60"/>
+  <circle class="ring r3" cx="500" cy="120" r="60"/>
+
+  <!-- curse-style markings (original geometric) -->
+  <g class="mark">
+    <path d="M120 70 q30 50 0 100"/><path d="M150 85 q18 35 0 70"/>
+    <path d="M880 70 q-30 50 0 100"/><path d="M850 85 q-18 35 0 70"/>
+    <path d="M70 120 h30"/><path d="M900 120 h30"/>
+  </g>
+
+  <!-- embers -->
+  <circle class="ember"    cx="230" cy="235" r="2"/>
+  <circle class="ember e2" cx="340" cy="235" r="1.5"/>
+  <circle class="ember e3" cx="450" cy="235" r="2.2"/>
+  <circle class="ember e4" cx="570" cy="235" r="1.6"/>
+  <circle class="ember e5" cx="680" cy="235" r="2"/>
+  <circle class="ember e6" cx="780" cy="235" r="1.4"/>
+
+  <!-- twin blade slashes -->
+  <line class="slash"    x1="250" y1="200" x2="750" y2="40"  filter="url(#soft)"/>
+  <line class="slash s2" x1="250" y1="40"  x2="750" y2="200" filter="url(#soft)"/>
+
+  <text class="ghost" x="500" y="132" text-anchor="middle">RANJINEE</text>
+  <text class="title" x="500" y="132" text-anchor="middle">RANJINEE</text>
+  <text class="sub"   x="500" y="178" text-anchor="middle">AI/ML  ·  GAME DEV  ·  CSE @ ULAB</text>
+</svg>
