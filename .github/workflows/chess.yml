@@ -37,7 +37,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase
-          git add .
+                    git add .
           git commit -m "${ISSUE_TITLE} by ${ISSUE_AUTHOR}"
+          git pull --rebase
           git push
