@@ -137,7 +137,7 @@ forging:         ▓▓▓▓▓▓▓▓  # you'll know when it's ready
 
 <h2>📊 &gt; battle record</h2>
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Priyangbada-Pikee-Ranjinee&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FF4D6D&text_color=EDE0D4&icon_color=B3001B&ring_color=FF4D6D&hide_rank=true&include_all_commits=true&count_private=true&custom_title=Battle%20Record"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Priyangbada-Pikee-Ranjinee&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FF4D6D&text_color=EDE0D4&icon_color=B3001B&ring_color=FF4D6D&hide_rank=true&custom_title=Battle%20Record"/>
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyangbada-Pikee-Ranjinee&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FF4D6D&text_color=EDE0D4&custom_title=Cursed%20Techniques"/>
 </p>
 <p align="center">
@@ -160,8 +160,7 @@ forging:         ▓▓▓▓▓▓▓▓  # you'll know when it's ready
 <p align="center">
   <img src="https://img.shields.io/badge/♟️_Chess_Player-0A0A0A?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/🎨_Painter-0A0A0A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/🥁_Heavy_Metal_Drummer-0A0A0A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/🗣️_English_·_Bangla-0A0A0A?style=for-the-badge"/>
+
 </p>
 
 <p align="center">
