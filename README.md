@@ -14,7 +14,7 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=24&duration=3000&pause=800&color=FF4D6D&center=true&vCenter=true&width=760&lines=%F0%9F%A9%B8+I%27m+Ranjinee.;%F0%9F%A9%B8+Two+blades.+One+curse.+Zero+bugs.;%F0%9F%9A%81+I+build+things+that+find+the+lost.;%F0%9F%90%85+Something+stirs+in+the+mangroves...;%E2%9A%94%EF%B8%8F+The+rest+is+classified." alt="Typing SVG"/ alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=24&duration=3000&pause=800&color=FF4D6D&center=true&vCenter=true&width=760&lines=%F0%9F%A9%B8+I%27m+Ranjinee.;%F0%9F%A9%B8+Two+blades.+One+curse.+Zero+bugs.;%F0%9F%9A%81+I+build+things+that+find+the+lost.;%F0%9F%90%85+Something+stirs+in+the+mangroves...;%E2%9A%94%EF%B8%8F+The+rest+is+classified." alt="Typing SVG"/>
 </p>
 
 <!-- Badges -->
@@ -31,19 +31,11 @@
   </a>
 </p>
 
-<!-- Twin GIFs: the blade and the curse -->
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="aot.gif" width="100%" alt="the blade"/><br/>
-      <sub><b>🧣 THE BLADE</b> — calm, loyal, precise</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="sakuna.gif" width="100%" alt="the curse"/><br/>
-      <sub><b>🩸 THE CURSE</b> — fearless, ruthless, unstoppable</sub>
-    </td>
-  </tr>
-</table>
+<!-- The curse (top) -->
+<p align="center">
+  <img src="sakuna.gif" width="70%" alt="the curse"/><br/>
+  <sub><b>🩸 THE CURSE</b> — fearless, ruthless, unstoppable</sub>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:FF4D6D,100:0A0A0A&height=2" width="100%"/>
 
@@ -160,7 +152,12 @@ forging:         ▓▓▓▓▓▓▓▓  # you'll know when it's ready
 <p align="center">
   <img src="https://img.shields.io/badge/♟️_Chess_Player-0A0A0A?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/🎨_Painter-0A0A0A?style=for-the-badge"/>
+</p>
 
+<!-- The blade (bottom) -->
+<p align="center">
+  <img src="aot.gif" width="70%" alt="the blade"/><br/>
+  <sub><b>🧣 THE BLADE</b> — calm, loyal, precise</sub>
 </p>
 
 <p align="center">
